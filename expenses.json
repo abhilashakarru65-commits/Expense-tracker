@@ -1,0 +1,10 @@
+[
+    {
+        "name": "Food",
+        "amount": 300.0
+    },
+    {
+        "name": "Travel",
+        "amount": 150.0
+    }
+]
